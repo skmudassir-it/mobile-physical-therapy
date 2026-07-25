@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Medical Cross with motion lines -->
+  <defs>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="oklch(0.45 0.15 200)" />
+      <stop offset="100%" stop-color="oklch(0.55 0.18 200)" />
+    </linearGradient>
+  </defs>
+
+  <!-- Motion/action lines (indicating mobility) -->
+  <g stroke="oklch(0.45 0.15 200 / 0.40)" stroke-width="3" stroke-linecap="round">
+    <line x1="145" y1="55" x2="165" y2="45" />
+    <line x1="150" y1="70" x2="170" y2="65" />
+    <line x1="148" y1="85" x2="168" y2="83" />
+  </g>
+
+  <!-- Medical Cross (Plus) -->
+  <g fill="url(#tealGrad)">
+    <rect x="70" y="45" width="24" height="88" rx="6" />
+    <rect x="38" y="77" width="88" height="24" rx="6" />
+  </g>
+
+  <!-- "FlexCare" text -->
+  <text
+    x="100"
+    y="165"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="22"
+    font-weight="700"
+    fill="oklch(0.45 0.15 200)"
+    letter-spacing="-0.5"
+  >
+    FlexCare
+  </text>
+
+  <!-- "Mobile PT" text -->
+  <text
+    x="100"
+    y="185"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="12"
+    font-weight="300"
+    fill="oklch(0.45 0.02 260)"
+    letter-spacing="2"
+  >
+    MOBILE PT
+  </text>
+</svg>
